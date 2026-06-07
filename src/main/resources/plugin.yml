@@ -1,0 +1,8 @@
+name: GlowStaff
+version: '1.0'
+main: me.jdelg.glowStaff.GlowStaff
+api-version: '1.21'
+load: STARTUP
+authors: [ JoacoIdk ]
+description: Fix 4 staff glow
+comm
