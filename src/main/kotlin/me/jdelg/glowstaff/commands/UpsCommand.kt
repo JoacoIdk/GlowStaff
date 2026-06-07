@@ -7,8 +7,9 @@ import org.bukkit.command.Command
 import org.bukkit.command.CommandExecutor
 import org.bukkit.command.CommandSender
 import org.bukkit.entity.Player
+import kotlin.math.floor
 
-class UpCommand : CommandExecutor {
+class UpsCommand : CommandExecutor {
     override fun onCommand(
         sender: CommandSender,
         command: Command,
@@ -22,26 +23,27 @@ class UpCommand : CommandExecutor {
             return true
 
         if (args.isEmpty()) {
-            sender.sendMessage(Component.text("Usage: /up <int>"))
+            sender.sendMessage(Component.text("Usage: /ups <int>"))
             return true
         }
 
-        var level = args[0].toDoubleOrNull()
+        val number = args[0].toIntOrNull()
 
-        if (level == null) {
-            sender.sendMessage(Component.text("Usage: /up <double>"))
+        if (number == null) {
+            sender.sendMessage(Component.text("Usage: /ups <int>"))
             return true
         }
 
         val location = sender.location
+        var level = sender.location.y + number
 
         if (level > location.world.maxHeight)
             level = location.world.maxHeight + 1.0
 
-        val final = location.add(0.0, level, 0.0)
+        location.y = floor(level)
 
-        final.add(0.0, -1.0, 0.0).block.type = Material.GLASS
-        sender.teleport(final)
+        location.subtract(0.0, 1.0, 0.0).block.type = Material.GLASS
+        sender.teleport(location)
         sender.sendMessage(Component.text("Woosh!").color(NamedTextColor.LIGHT_PURPLE))
 
         return true

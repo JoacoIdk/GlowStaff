@@ -1,8 +1,22 @@
 name: GlowStaff
-version: '1.0'
-main: me.jdelg.glowStaff.GlowStaff
+version: '2.5'
+main: me.jdelg.glowstaff.GlowStaff
 api-version: '1.21'
 load: STARTUP
 authors: [ JoacoIdk ]
-description: Fix 4 staff glow
-comm
+description: Quality of life shit
+commands:
+  glow:
+    permission: glow.glow
+    description: Toggle glowing
+  pvp:
+    description: Simple pvp settings
+  ups:
+    permission: glow.ups
+    description: Fuck you worldedit
+  demo:
+    permission: glow.demo
+    description: Because, why not?
+  scale:
+    permission: glow.scale
+    description: So it's easier to be cockroach sized

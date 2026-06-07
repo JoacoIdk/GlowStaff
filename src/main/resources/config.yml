@@ -1,0 +1,30 @@
+pvp:
+  # Messages for broadcasting global pvp toggling.
+  global-enable: '<dark_red>PVP HAS BEEN ENABLED FOR EVERYONE.</dark_red>'
+  global-disable: '<dark_green>PVP HAS BEEN DISABLED FOR EVERYONE.</dark_green>'
+  # Messages for individuals toggling pvp.
+  enabled: '<red>You have enabled pvp.</red>'
+  disabled: '<green>You have disabled pvp.</green>'
+  # Messages for trying to pvp while pvp is off.
+  self-off: '<red>You have pvp turned off!</red>'
+  other-off: '<red>That player has pvp turned off!</red>'
+  # The amount of time pvp tag lasts.
+  tag-time: 30
+  # Things to block while tagged.
+  tagged-block-commands:
+    - /spawn
+    - /home
+    - /warp
+    - /tpa
+  tagged-block-teleport: true
+  # Tag message
+  tagged: '<red>You have been pvp tagged!</red> <gray>(This lasts 30 seconds)</gray>'
+  tagged-reminder: '<red>You are currently pvp tagged.</red>'
+  untagged: '<green>You are no longer tagged!</green>'
+
+
+pets:
+  # How many pets should we allow per-player.
+  limit: 5
+  # Message when over the limit
+  limit-message: '<red>Sorry, you have reached the pet limit.</red>'
